@@ -1,5 +1,5 @@
 # Anla support site
 
-Support and privacy pages for the Anla app in English, Azerbaijani, Russian and Turkish, served by GitHub Pages.
+Help and privacy pages for the Anla app in its eight languages, served by GitHub Pages.
 
-The az, ru and tr texts have not been reviewed by a native reader yet.
+Native readers have not reviewed the texts yet. If a sentence sounds wrong in your language, please open an issue.
